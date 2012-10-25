@@ -1,3 +1,4 @@
+# shell script
 ## bk - backup files
 
 #### SYNOPSIS
@@ -6,9 +7,9 @@
 #### DESCRIPTION
     following rules.
 
-        1) source_file_name.YYYYMMDD
-        2) _source-file-name_._YYYYMMDD_._hhmmss_    , if the file with a name above already exists
-        3) _source-file-name_._YYYYMMDD_._hhmmss_._N_
+        (1) source_file_name.YYYYMMDD
+        (2) _source-file-name_._YYYYMMDD_._hhmmss_    , if the file with a name above already exists
+        (3) _source-file-name_._YYYYMMDD_._hhmmss_._N_
 
 #### EXIT STATUS
     The following exit values are returnd:  
