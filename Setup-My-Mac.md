@@ -1,5 +1,10 @@
 # Mac環境構築メモ
 
+## Mac OS
+
+* Dashboard をスペースから除外する
+  System Preference -> Mission Control -> Dashboard を操作スペースとして表示: OFF
+ 
 ## Productivity
 
 ### Dropbox (クラウドストレージ)
