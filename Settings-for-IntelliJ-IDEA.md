@@ -29,3 +29,9 @@ for IntelliJ IDEA Ultimate Edition
   * Run
      * Run with Coverage <- Command+Enter
 
+## Code Style (Project Settings ->)
+* Scala
+  * Wrapping and Braces
+     * Keep when reformatting
+        * Simple blocks in one line: F -> T
+        * Simple methods in one line: F -> T
