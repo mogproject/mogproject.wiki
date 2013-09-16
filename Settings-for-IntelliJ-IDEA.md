@@ -21,8 +21,8 @@ for IntelliJ IDEA Ultimate Edition
      * Type Hierarchy <- backspace(C-h) と重なるのでとりあえず削除
   * Code
      * Completion
-        * Basic <- Command+/
-        * SmartType <- Command+option+/
+         * Basic <- Command+/
+         * SmartType <- Command+option+/
      * Comment with Line Comment <- Control+Shift+/
      * Comment with Block Comment <- Control+Command+/
      * Reformat Code... <- Control+L
@@ -33,5 +33,5 @@ for IntelliJ IDEA Ultimate Edition
 * Scala
   * Wrapping and Braces
      * Keep when reformatting
-        * Simple blocks in one line: F -> T
-        * Simple methods in one line: F -> T
+         * Simple blocks in one line: F -> T
+         * Simple methods in one line: F -> T
