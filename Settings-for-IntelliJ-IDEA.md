@@ -7,3 +7,25 @@ for IntelliJ IDEA Ultimate Edition
 * C/C++
 * Python
 * CodeGlance
+
+## Keymap (copy from 'Emacs')
+* Editor Actions
+  * Delete to Word End <- Command+D
+  * Duplicate Line or Block <- Control+Shift+D
+  * Page Up <- Command+V
+* Main menu
+  * Edit
+     * Copy <- Command+W
+     * Duplicate Line or Block <- Control+Shift+D
+  * Navigate
+     * Type Hierarchy <- backspace(C-h) と重なるのでとりあえず削除
+  * Code
+     * Completion
+        * Basic <- Command+/
+        * SmartType <- Command+option+/
+     * Comment with Line Comment <- Control+Shift+/
+     * Comment with Block Comment <- Control+Command+/
+     * Reformat Code... <- Control+L
+  * Run
+     * Run with Coverage <- Command+Enter
+
