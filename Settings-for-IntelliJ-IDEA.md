@@ -22,7 +22,7 @@ for IntelliJ IDEA Ultimate Edition
   * Code
      * Completion
          * Basic <- Command+/
-         * SmartType <- Command+option+/
+         * SmartType <- Command+\
      * Comment with Line Comment <- Control+Shift+/
      * Comment with Block Comment <- Control+Command+/
      * Reformat Code... <- Control+L
