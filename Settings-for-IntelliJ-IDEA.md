@@ -7,6 +7,7 @@ for IntelliJ IDEA Ultimate Edition
 * C/C++
 * Python
 * CodeGlance
+* Grep Console
 
 ## Keymap (copy from 'Emacs')
 * Editor Actions
