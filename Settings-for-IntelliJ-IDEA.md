@@ -8,6 +8,8 @@ for IntelliJ IDEA Ultimate Edition
 * Python
 * CodeGlance
 * Grep Console
+* IDEAmacs  
+  enables 'transpose chars'
 
 ## Keymap (copy from 'Emacs')
 * Editor Actions
@@ -19,7 +21,7 @@ for IntelliJ IDEA Ultimate Edition
      * Copy <- Command+W
      * Duplicate Line or Block <- Control+Shift+D
   * Navigate
-     * Type Hierarchy <- backspace(C-h) と重なるのでとりあえず削除
+     * Type Hierarchy <- remove: conflicts with backspace(C-h)
   * Code
      * Completion
          * Basic <- Command+/
@@ -29,6 +31,8 @@ for IntelliJ IDEA Ultimate Edition
      * Reformat Code... <- Control+L
   * Run
      * Run with Coverage <- Command+Enter
+  * VCS
+     * Update Project <- remove: conflicts with transpose chars(C-t)
 
 ## Code Style (Project Settings ->)
 * Scala
