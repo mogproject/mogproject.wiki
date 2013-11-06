@@ -4,13 +4,18 @@ for IntelliJ IDEA Ultimate Edition
 * /Applications/IntelliJ\ IDEA\ 12.app/bin/idea.vmoptions
 
 ```
--Xms128m
--Xmx1g
--XX:MaxPermSize=350m
+-Xms512m
+-Xmx1024m
+-XX:MaxPermSize=512m
+-ea
+-server
+-XX:+DoEscapeAnalysis
+-XX:+UseCompressedOops
+-XX:+UnlockExperimentalVMOptions
+-XX:+UseParallelGC
 -XX:ReservedCodeCacheSize=96m
 -XX:+UseCodeCacheFlushing
 -XX:+UseCompressedOops
--server
 ```
 
 ## Plugins
