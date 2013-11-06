@@ -1,5 +1,18 @@
 for IntelliJ IDEA Ultimate Edition
 
+## VM Options
+* /Applications/IntelliJ\ IDEA\ 12.app/bin/idea.vmoptions
+
+```
+-Xms128m
+-Xmx1g
+-XX:MaxPermSize=350m
+-XX:ReservedCodeCacheSize=96m
+-XX:+UseCodeCacheFlushing
+-XX:+UseCompressedOops
+-server
+```
+
 ## Plugins
 * Scala
 * SBT
