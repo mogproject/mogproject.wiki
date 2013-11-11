@@ -17,6 +17,11 @@
     For using mouse.
 * Security & Privacy
   * General -> Allow applications downloaded from: Anywhere
+* Keyboard
+  * Modifier keys...
+    Option -> Command, Command -> Option
+* Sharing
+  * Computer Name
 
 ## Installing
 
@@ -24,13 +29,22 @@
 
 ### KeyRemap4MakBook
 
-### Dropbox (クラウドストレージ)
+### Dropbox
+
+### PCKeyboardHack
+
+## Shell work
+
+```
+$ mkdir ~/proj
+$ sudo su - 
+# ln -s /Users/user/proj /proj
+# ln -s /Users/user/Dropbox /Dropbox
+# nvram SystemAudioVolume=%80    #### Disable startup chimeD
+```
 
 ### Alfred (キーボードランチャー)
 http://www.alfredapp.com/
-
-### AquaSKK (日本語入力)
-http://aquaskk.sourceforge.jp/
 
 ### BetterTouchTool
 
