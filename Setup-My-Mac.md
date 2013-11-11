@@ -15,10 +15,14 @@
 * Mouse
   * Scroll direction: natural: OFF
     For using mouse.
+* Security & Privacy
+  * General -> Allow applications downloaded from: Anywhere
 
 ## Installing
 
 ### Firefox
+
+### KeyRemap4MakBook
 
 ### Dropbox (クラウドストレージ)
 
@@ -27,8 +31,6 @@ http://www.alfredapp.com/
 
 ### AquaSKK (日本語入力)
 http://aquaskk.sourceforge.jp/
-
-### KeyRemap4MakBook
 
 ### BetterTouchTool
 
