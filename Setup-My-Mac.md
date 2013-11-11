@@ -2,10 +2,23 @@
 
 ## Mac OS
 
-* Dashboard をスペースから除外する  
-  System Preference -> Mission Control -> Dashboard を操作スペースとして表示: OFF
- 
-## Productivity
+### System Preferences
+
+* Displays
+  * Arrangement
+    Apply to dual monitor.
+* Mission Control
+  * Show Dashboard as a space: OFF
+* Language & Text
+  * Input sources
+    Enable Kotoeri.
+* Mouse
+  * Scroll direction: natural: OFF
+    For using mouse.
+
+## Installing
+
+### Firefox
 
 ### Dropbox (クラウドストレージ)
 
