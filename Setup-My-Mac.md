@@ -103,6 +103,7 @@ http://www.alfredapp.com/
 * sbt
 * tmux
 * redis
+* scala
 
 ## Editor/IDE
 ### Emacs
