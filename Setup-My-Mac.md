@@ -51,6 +51,12 @@ http://www.alfredapp.com/
 ### Skitch
 
 
+## HomeBrew
+
+* git
+* wget
+
+
 ## Editor/IDE
 ### Emacs
 ### Intellij IDEA
