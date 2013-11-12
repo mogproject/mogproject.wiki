@@ -27,6 +27,27 @@
 
 ### Firefox
 
+#### Add-ons
+
+* Adblock Plus
+* AutoPagerize
+* Make Link
+* Open Link in New Tab
+* Pocket
+* Speed Dial
+* Text Link
+* KeySnail
+  * Dark Theme
+  * bmany
+  * Builtin command as Ext
+  * Caret hint
+  * github helper
+  * HoK
+  * Keybind helper
+  * Option key as meta key (modified)
+  * Tanything
+  * Yet Anather Twitter Client Keysnail
+
 ### KeyRemap4MakBook
 
 ### Dropbox
