@@ -102,7 +102,7 @@ http://www.alfredapp.com/
 * wget
 * sbt
 * tmux
-
+* redis
 
 ## Editor/IDE
 ### Emacs
