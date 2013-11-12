@@ -22,10 +22,23 @@
     Option -> Command, Command -> Option
 * Sharing
   * Computer Name
+* Dock
+  * Position on screen: Left
+* User
+  * NAS <- smb://...
+  * Advanced Option
+     * /bin/zsh
+
 
 ## Installing
 
+### Dropbox
+
 ### Firefox
+
+#### about:config
+
+* browser.search.openintab: false -> true
 
 #### Add-ons
 
@@ -36,7 +49,7 @@
 * Pocket
 * Speed Dial
 * Text Link
-* KeySnail
+* KeySnail (init file is in Dropbox)
   * Dark Theme
   * bmany
   * Builtin command as Ext
@@ -45,12 +58,13 @@
   * HoK
   * Keybind helper
   * Option key as meta key (modified)
+  * Set Mac
   * Tanything
   * Yet Anather Twitter Client Keysnail
 
 ### KeyRemap4MakBook
 
-### Dropbox
+* copy to ~/Library/Application Support/KeyRemap4MakBook/private.xml
 
 ### PCKeyboardHack
 
@@ -71,6 +85,9 @@ http://www.alfredapp.com/
 
 ### Skitch
 
+### Thunderbird
+
+### JDK 7
 
 ## HomeBrew
 
