@@ -34,6 +34,8 @@
 
 ### Dropbox
 
+### iTerm2
+
 ### Firefox
 
 #### about:config
@@ -71,6 +73,7 @@
 ## Shell work
 
 ```
+$ echo '. /Dropbox/config/_zshrc' > ~/.zshrc
 $ mkdir ~/proj
 $ sudo su - 
 # ln -s /Users/user/proj /proj
@@ -88,6 +91,10 @@ http://www.alfredapp.com/
 ### Thunderbird
 
 ### JDK 7
+
+### Update OS
+
+### XCode
 
 ## HomeBrew
 
