@@ -101,6 +101,7 @@ http://www.alfredapp.com/
 * git
 * wget
 * sbt
+* tmux
 
 
 ## Editor/IDE
