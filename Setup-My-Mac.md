@@ -100,6 +100,7 @@ http://www.alfredapp.com/
 
 * git
 * wget
+* sbt
 
 
 ## Editor/IDE
