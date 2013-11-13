@@ -80,7 +80,8 @@ $ mkdir ~/proj
 $ sudo su - 
 # ln -s /Users/user/proj /proj
 # ln -s /Users/user/Dropbox /Dropbox
-# nvram SystemAudioVolume=%80    #### Disable startup chimeD
+# nvram SystemAudioVolume=%80    #### Disable startup chime
+# exit
 ```
 
 ### Alfred (キーボードランチャー)
@@ -109,5 +110,17 @@ http://www.alfredapp.com/
 
 ## Editor/IDE
 ### Emacs
+
+* Installation
+
+```
+$ brew install emacs
+```
+
+* Link to Dropbox
+```
+$ ln -s $DROPBOX_DIR/bin/config/_emacs.d/ ~/.emacs.d
+```
+
 ### Intellij IDEA
 ### Eclipse (optional)
