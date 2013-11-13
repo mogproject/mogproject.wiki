@@ -41,6 +41,8 @@
 #### about:config
 
 * browser.search.openintab: false -> true
+* browser.tabs.closeWindowWithLastTab: true -> false
+* browser.tabs.warnOnClose;false: true -> false
 
 #### Add-ons
 
