@@ -108,6 +108,12 @@ http://www.alfredapp.com/
 * redis
 * scala
 
+### Python
+
+```
+pip install pep8
+```
+
 ## Editor/IDE
 ### Emacs
 
