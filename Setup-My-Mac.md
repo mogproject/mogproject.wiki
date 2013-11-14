@@ -113,7 +113,8 @@ Preferences -> Downloads -> Command Line Tool (Install)
 ### Python
 
 ```
-pip install pep8
+sudo pip install pep8
+sudo pip install pycrypto
 ```
 
 ## Editor/IDE
