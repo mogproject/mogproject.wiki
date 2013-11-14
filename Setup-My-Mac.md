@@ -99,6 +99,8 @@ http://www.alfredapp.com/
 
 ### XCode
 
+Preferences -> Downloads -> Command Line Tool (Install)
+
 ## HomeBrew
 
 * git
