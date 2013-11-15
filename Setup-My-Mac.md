@@ -43,6 +43,7 @@
 * browser.search.openintab: false -> true
 * browser.tabs.closeWindowWithLastTab: true -> false
 * browser.tabs.warnOnClose;false: true -> false
+* mousewheel.default.delta_multiplier_y: 100 -> 500
 
 #### Add-ons
 
