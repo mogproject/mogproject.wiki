@@ -135,3 +135,4 @@ $ ln -s $DROPBOX_DIR/bin/config/_emacs.d/ ~/.emacs.d
 ### Intellij IDEA
 ### Eclipse (optional)
 ### CheatSheet
+### Keynote
