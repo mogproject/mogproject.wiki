@@ -9,6 +9,11 @@
     Apply to dual monitor.
 * Mission Control
   * Show Dashboard as a space: OFF
+  * Automatically rearrange Spaces based on most recent use: OFF
+  * Hot Corners
+     * top-left: Launchpad
+     * bottom-left: Dashboard
+     * top-right: Notification Center
 * Language & Text
   * Input sources
     Enable Kotoeri.
