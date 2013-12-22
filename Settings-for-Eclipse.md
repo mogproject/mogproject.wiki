@@ -11,6 +11,7 @@ http://stackoverflow.com/questions/17457069/enabling-c11-in-eclipse-juno-kepler-
 
 * Key bindings
   * Run - Command+Enter
+  * Delete Previous - ^H
 
 * Run configurations
 
