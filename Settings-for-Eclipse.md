@@ -2,7 +2,7 @@ for Eclipse CDT
 
 ### for Mac
 
-* Enable C++11
+* Enable C++11  
 http://stackoverflow.com/questions/17457069/enabling-c11-in-eclipse-juno-kepler-cdt
 
 * Install Emacs+
