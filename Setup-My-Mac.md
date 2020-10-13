@@ -84,10 +84,17 @@
 $ echo '. /Dropbox/config/_zshrc' > ~/.zshrc
 $ mkdir ~/proj
 $ sudo su - 
-# ln -s /Users/user/proj /proj
-# ln -s /Users/user/Dropbox /Dropbox
+### # ln -s /Users/user/proj /proj
+### # ln -s /Users/user/Dropbox /Dropbox
 # nvram SystemAudioVolume=%80    #### Disable startup chime
 # exit
+```
+
+- `/etc/synthetic.conf` (Mac 10.15-)
+
+```
+proj    Users/master/proj
+Dropbox Users/master/Dropbox
 ```
 
 ### Alfred (キーボードランチャー)
