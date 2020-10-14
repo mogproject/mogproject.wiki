@@ -14,6 +14,7 @@ Mac OS Catalina
 - Scroll Reverser
   - Start at login
 - Copy back
-  - `.ssh`
+  - `.ssh/config`
+  - `.ssh/*`
   - `.kattisrc`
   - `/etc/synthetic.conf`
