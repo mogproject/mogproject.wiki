@@ -13,3 +13,7 @@ Mac OS Catalina
 - Homebrew
 - Scroll Reverser
   - Start at login
+- Copy back
+  - `.ssh`
+  - `.kattisrc`
+  - `/etc/synthetic.conf`
