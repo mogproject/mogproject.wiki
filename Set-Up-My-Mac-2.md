@@ -13,8 +13,9 @@ Mac OS Catalina
 - Homebrew
 - Scroll Reverser
   - Start at login
+  - Not reverse mouse
 - Copy back
-  - `.ssh/config`
-  - `.ssh/*`
-  - `.kattisrc`
+  - `~/.ssh/config`
+  - `~/.ssh/*`
+  - `~/.kattisrc`
   - `/etc/synthetic.conf`
