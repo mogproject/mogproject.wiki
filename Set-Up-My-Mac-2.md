@@ -11,3 +11,5 @@ Mac OS Catalina
 - iTerm2
 - Dropbox
 - Homebrew
+- Scroll Reverser
+  - Start at login
