@@ -4,3 +4,10 @@ MacBook Pro (15-inch, 2016)
 Mac OS Catalina
 ```
 
+- System Preferences
+
+
+- Firefox
+- iTerm2
+- Dropbox
+- Homebrew
