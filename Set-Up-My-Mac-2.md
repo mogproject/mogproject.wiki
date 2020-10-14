@@ -25,6 +25,11 @@ sudo spctl --master-disable
     - Temperature: Celsius
     - Advanced
       - Measurement units: Metric
+  - Keyboard
+    - Modifier Keys
+      - Caps Lock -> Control
+    - Text
+      - Disable auto-corrections
   - Sharing
     - Set computer name
   - Sound
