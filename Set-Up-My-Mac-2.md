@@ -13,7 +13,7 @@ Mac OS Catalina
 - Homebrew
 - Scroll Reverser
   - Start at login
-  - Not reverse mouse
+  - Not reverse trackpad
 - Copy back
   - `~/.ssh/config`
   - `~/.ssh/*`
