@@ -12,4 +12,5 @@ MacOS Monterey
 - tmux
 - iTerm2
 - Homebrew
-
+- Vim
+  - `git clone https://github.com/gmarik/Vundle.vim.git ~/.vim/bundle/Vundle.vim`
