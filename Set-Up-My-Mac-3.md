@@ -3,3 +3,13 @@
 MacBook Pro (14 inch, 2022)
 MacOS Monterey
 ```
+
+- System Preferences
+- Firefox
+- Dropbox
+- Fonts
+  - EssentialPragmataPro
+- tmux
+- iTerm2
+- Homebrew
+
