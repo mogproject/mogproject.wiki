@@ -5,6 +5,16 @@ MacOS Monterey
 ```
 
 - System Preferences
+  - Dock
+    - Create separators
+
+```
+defaults write com.apple.dock persistent-apps -array-add '{tile-type="spacer-tile";}'
+defaults write com.apple.dock persistent-apps -array-add '{tile-type="spacer-tile";}'
+defaults write com.apple.dock persistent-apps -array-add '{tile-type="spacer-tile";}'
+killall Dock
+```
+
 - Firefox
 - Dropbox
 - Fonts
