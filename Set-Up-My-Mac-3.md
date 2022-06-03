@@ -34,3 +34,13 @@ killall Dock
 - Miniconda3
 - Aqua SKK
 
+## For Working
+
+- VS Code
+- Zoom
+- Slack
+
+## For Relaxing
+
+- Copy all audio files
+
