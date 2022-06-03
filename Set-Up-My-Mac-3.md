@@ -30,4 +30,5 @@ killall Dock
 - Better Touch Tool (ver 2)
 - Menu World Time
 - SoundSource
+- Miniconda3
 
