@@ -23,6 +23,7 @@ killall Dock
 - tmux
 - iTerm2
 - Homebrew
+- Emacs: `brew install emacs`
 - Vim
   - `git clone https://github.com/gmarik/Vundle.vim.git ~/.vim/bundle/Vundle.vim`
 - SSH settings
