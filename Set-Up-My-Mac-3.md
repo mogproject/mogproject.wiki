@@ -28,4 +28,6 @@ killall Dock
   - Copy `~/.ssh` from the current machine.
 - Scroll Reverser
 - Better Touch Tool (ver 2)
+- Menu World Time
+- SoundSource
 
