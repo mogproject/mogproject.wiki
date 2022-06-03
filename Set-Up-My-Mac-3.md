@@ -14,7 +14,7 @@ defaults write com.apple.dock persistent-apps -array-add '{tile-type="spacer-til
 defaults write com.apple.dock persistent-apps -array-add '{tile-type="spacer-tile";}'
 killall Dock
 ```
-
+- Reduced security (shutdown, press & hold the power button)
 - Firefox
 - Dropbox
 - Fonts
