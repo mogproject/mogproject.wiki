@@ -32,4 +32,5 @@ killall Dock
 - Menu World Time
 - SoundSource
 - Miniconda3
+- Aqua SKK
 
