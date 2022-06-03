@@ -16,6 +16,7 @@ killall Dock
 ```
 - Reduced security (shutdown, press & hold the power button)
 - Firefox
+- Chrome
 - Dropbox
 - Fonts
   - EssentialPragmataPro
