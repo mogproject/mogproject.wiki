@@ -41,6 +41,7 @@ killall Dock
 - VS Code
 - Zoom
 - Slack
+- MacTeX
 
 ## For Relaxing
 
