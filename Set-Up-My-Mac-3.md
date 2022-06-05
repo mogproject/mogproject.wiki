@@ -34,6 +34,7 @@ killall Dock
 - SoundSource
 - Miniconda3
 - Aqua SKK
+- Thunderbird
 
 ## For Working
 
