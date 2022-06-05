@@ -42,6 +42,7 @@ killall Dock
 - Zoom
 - Slack
 - MacTeX
+- Zotero
 
 ## For Relaxing
 
