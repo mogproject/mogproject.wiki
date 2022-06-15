@@ -48,3 +48,9 @@ killall Dock
 
 - Copy all audio files
 
+## Memo
+
+```
+defaults write com.apple.menuextra.clock "DateFormat" "MM/dd hh:mm"
+defaults read com.apple.menuextra.clock "DateFormat"
+```
