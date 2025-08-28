@@ -6,3 +6,6 @@
   - Shrink 400*1024 MB + 250*1024MB from C
   - D (Games): 4096000MB
   - E (Data): rest
+- gpedit.msc
+  - Disable location-awareness
+  - Disable Windows Update
