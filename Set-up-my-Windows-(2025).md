@@ -1,1 +1,4 @@
-- 
+- Create local account
+  - Shift + F10
+  - run `oobe/BypassNR0.cmd`
+  - disconnect from internet
