@@ -9,3 +9,7 @@
 - gpedit.msc
   - Disable location-awareness
   - Disable Windows Update
+- Windows Power Toys
+  - Keyboard Manager
+    - Win (Right) to IME Mode Change
+    - Caps Lock to Ctrl (Left)
