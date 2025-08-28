@@ -2,3 +2,7 @@
   - Shift + F10
   - run `oobe/BypassNR0.cmd`
   - disconnect from internet
+- Partitioning
+  - Shrink 400*1024 MB + 250*1024MB from C
+  - D (Games): 4096000MB
+  - E (Data): rest
